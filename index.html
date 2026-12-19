@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>myT Apps</title>
+  <meta name="description" content="Apps for clinics, masjids, food and home services in Mahabubnagar. They open right in your phone's browser, and Masjid Time installs on any Android TV.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#07090c">
+  <meta property="og:title" content="myT Apps">
+  <meta property="og:description" content="Apps that just work. No app store needed.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myt-apps.github.io/">
+  <link rel="canonical" href="https://myt-apps.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#apps">Skip to the apps</a>
+
+  <nav class="nav" aria-label="Main">
+    <div class="nav-in">
+      <a class="brand" href="#top" aria-label="myT Apps, back to top"><span class="brand-mark">myT</span> Apps</a>
+      <div class="nav-links">
+        <a href="#apps">Apps</a>
+        <a href="#help">Install help</a>
+        <a class="btn primary small" href="#masjid-time">Get Masjid Time</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="grid-lines" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <div class="hero-copy reveal">
+        <p class="pill"><span class="dot"></span> Made in Mahabubnagar</p>
+        <h1>Apps that just work. <span class="soft">No app store needed.</span></h1>
+        <p class="lead">Clinic tokens, food delivery, home repairs and masjid prayer times. Open them in your phone's browser, or put Masjid Time on any Android TV.</p>
+        <div class="actions">
+          <a class="btn primary big" href="#apps">See the apps</a>
+          <a class="btn ghost big" href="#help">How to install</a>
+        </div>
+      </div>
+
+      <div class="orbit reveal" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="ring r2"></div>
+        <img class="float f1" src="assets/icons/masjid-time.png" alt="" width="96" height="96">
+        <img class="float f2" src="assets/icons/myqueue.png" alt="" width="96" height="96">
+        <img class="float f3" src="assets/icons/rovo.png" alt="" width="96" height="96">
+        <img class="float f4" src="assets/icons/home-repair.svg" alt="" width="96" height="96">
+        <div class="core">myT</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Opens in your browser</span><span>Works on iPhone and Android</span><span>Android TV ready</span><span>Add it to your home screen</span><span>Made in Mahabubnagar</span>
+      <span>Opens in your browser</span><span>Works on iPhone and Android</span><span>Android TV ready</span><span>Add it to your home screen</span><span>Made in Mahabubnagar</span>
+    </div>
+  </div>
+
+  <main>
+    <section id="apps" class="wrap section" aria-labelledby="apps-title">
+      <div class="section-head reveal">
+        <p class="kicker">The apps</p>
+        <h2 id="apps-title">Four apps for everyday life.</h2>
+      </div>
+
+      <!--
+        HOW TO EDIT A CARD
+        - To make a web app live: replace its "Coming soon" <span> with
+          <a class="btn primary" href="https://ITS-ADDRESS/">Open app</a>
+          and change data-status="soon" to data-status="live".
+        - Masjid Time's download button fills itself in from the newest release in
+          storetmobiles2-code/myTime-releases. Nothing to edit when a new version comes out.
+      -->
+
+      <div class="bento">
+        <article class="app tile wide reveal" id="masjid-time" data-status="live" data-tint="masjid">
+          <div class="tile-copy">
+            <img class="icon" src="assets/icons/masjid-time.png" alt="" width="64" height="64">
+            <h3>Masjid Time</h3>
+            <p class="tagline">Prayer and iqamah times on the masjid TV, with the adhan.</p>
+            <ul class="chips" aria-label="Works on">
+              <li>Android TV</li><li>Google TV</li><li>Android phones</li>
+            </ul>
+            <div class="actions" data-release-repo="storetmobiles2-code/myTime-releases">
+              <a class="btn primary" data-download href="https://github.com/storetmobiles2-code/myTime-releases/releases/latest">Download for Android TV</a>
+              <a class="btn ghost" href="#tv-help" data-open-help="tv-help">How to install</a>
+            </div>
+            <p class="meta" data-meta hidden></p>
+            <details class="check" data-check hidden>
+              <summary>Check the file</summary>
+              <p>After downloading, the file's SHA-256 fingerprint should be:</p>
+              <code data-sha></code>
+            </details>
+          </div>
+          <div class="mock tv" aria-hidden="true">
+            <div class="tv-screen">
+              <p class="tv-label">Next iqamah</p>
+              <p class="tv-prayer">Asr</p>
+              <p class="tv-count" data-countdown>12:40</p>
+              <div class="tv-row"><span>Fajr</span><span>Dhuhr</span><span class="on">Asr</span><span>Maghrib</span><span>Isha</span></div>
+            </div>
+            <div class="tv-stand"></div>
+          </div>
+        </article>
+
+        <article class="app tile reveal" id="myqueue" data-status="soon" data-tint="queue">
+          <div class="tile-copy">
+            <img class="icon" src="assets/icons/myqueue.png" alt="" width="64" height="64">
+            <h3>myQueue</h3>
+            <p class="tagline">Scan the clinic's QR code, take a token and see when your turn is near.</p>
+            <ul class="chips" aria-label="Works on">
+              <li>Any phone</li><li>Opens in the browser</li>
+            </ul>
+            <div class="actions">
+              <span class="btn disabled" aria-disabled="true">Coming soon</span>
+            </div>
+          </div>
+          <div class="mock token" aria-hidden="true">
+            <p class="tk-label"><span class="live"></span> Now serving</p>
+            <p class="tk-num">07</p>
+            <p class="tk-you">Your token <b>11</b> · 4 ahead</p>
+          </div>
+        </article>
+
+        <article class="app tile reveal" id="rovo" data-status="soon" data-tint="rovo">
+          <div class="tile-copy">
+            <img class="icon" src="assets/icons/rovo.png" alt="" width="64" height="64">
+            <h3>rovo</h3>
+            <p class="tagline">Order food from restaurants near you in Mahabubnagar.</p>
+            <ul class="chips" aria-label="Works on">
+              <li>Any phone</li><li>Opens in the browser</li>
+            </ul>
+            <div class="actions">
+              <span class="btn disabled" aria-disabled="true">Coming soon</span>
+            </div>
+          </div>
+          <div class="mock order" aria-hidden="true">
+            <div class="steps"><span class="done">Placed</span><span class="done">Cooking</span><span class="now">On the way</span></div>
+            <div class="bar"><i></i></div>
+          </div>
+        </article>
+
+        <article class="app tile wide reveal" id="home-repair" data-status="soon" data-tint="repair">
+          <div class="tile-copy">
+            <img class="icon" src="assets/icons/home-repair.svg" alt="" width="64" height="64">
+            <h3>Home Repair</h3>
+            <p class="tagline">Book verified electricians, plumbers, painters, flooring and AC repair at clear prices.</p>
+            <ul class="chips" aria-label="Works on">
+              <li>Any phone</li><li>Opens in the browser</li>
+            </ul>
+            <div class="actions">
+              <span class="btn disabled" aria-disabled="true">Coming soon</span>
+            </div>
+          </div>
+          <div class="mock trades" aria-hidden="true">
+            <span>Electrician</span><span>Plumber</span><span>Painter</span><span>Flooring</span><span>AC repair</span>
+            <p class="verified">✓ Verified</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="help" class="wrap section" aria-labelledby="help-title">
+      <div class="section-head reveal">
+        <p class="kicker">Install help</p>
+        <h2 id="help-title">Set up in a minute.</h2>
+      </div>
+
+      <div class="help-list">
+        <details id="home-screen-help" class="help reveal">
+          <summary>Put a web app on your home screen</summary>
+          <p>Open the app from this page first. Then:</p>
+          <ul>
+            <li><strong>Android (Chrome):</strong> tap the <strong>⋮</strong> menu, then <strong>Add to home screen</strong> or <strong>Install app</strong>.</li>
+            <li><strong>iPhone (Safari):</strong> tap the <strong>Share</strong> button, then <strong>Add to Home Screen</strong>.</li>
+          </ul>
+          <p>It then opens like any other app, and it always has the newest version.</p>
+        </details>
+
+        <details id="tv-help" class="help reveal">
+          <summary>Install Masjid Time on an Android TV</summary>
+          <ol>
+            <li>On the TV, install the free <strong>Downloader</strong> app from the Play Store.</li>
+            <li>Open Downloader, type <strong>myt-apps.github.io/tv</strong> and press <strong>Go</strong>.</li>
+            <li>When the download finishes, press <strong>Install</strong>. If the TV asks, allow Downloader to install unknown apps.</li>
+            <li>Open Masjid Time and set up your masjid.</li>
+          </ol>
+          <p>No Downloader? Download the file on a phone or computer, copy it to a USB stick, and open it with the TV's file manager.</p>
+          <p>Newer versions of Masjid Time can update themselves. Turn this on under <strong>Updates</strong> in the app's TV settings.</p>
+        </details>
+
+        <details id="safety" class="help reveal">
+          <summary>Is it safe to install an app from here?</summary>
+          <p>Android warns you about any app that doesn't come from the Play Store. That warning is normal for apps downloaded from a website.</p>
+          <ul>
+            <li>Download only from this page. Don't install copies that someone sends you.</li>
+            <li>Every version is signed with the same key, so Android only accepts a real new version as an update.</li>
+            <li>Under <strong>Check the file</strong>, you can compare the file's fingerprint before you install it.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section cta reveal" aria-label="Get started">
+      <h2>Try one now.</h2>
+      <p class="lead">No sign-up on this page, no ads and no tracking.</p>
+      <div class="actions center">
+        <a class="btn primary big" href="#apps">See the apps</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="brand" href="#top"><span class="brand-mark">myT</span> Apps</a>
+      <p>Made in Mahabubnagar.</p>
+    </div>
+  </footer>
+</body>
+</html>
