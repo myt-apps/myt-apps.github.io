@@ -25,7 +25,7 @@ The site then opens at https://myt-apps.github.io/.
   `Coming soon` line with `<a class="btn primary" href="https://ITS-ADDRESS/">Open app</a>`
   and set `data-status="live"`.
 - **New Masjid Time version:** nothing to do. The page asks GitHub for the newest
-  release in `storetmobiles2-code/myTime-releases` and links its `.apk` file,
+  release in `myt-apps/masjid-time-releases` and links its `.apk` file,
   with its size, date and SHA-256 fingerprint.
 - **Add an app:** copy a card in `index.html` and add its 192 px icon to `assets/icons/`.
 
