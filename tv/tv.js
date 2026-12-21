@@ -1,7 +1,7 @@
 // Short address for TVs: myt-apps.github.io/tv starts the newest Masjid Time download.
 (function () {
   'use strict';
-  var REPO = 'storetmobiles2-code/myTime-releases';
+  var REPO = 'myt-apps/masjid-time-releases';
   document.addEventListener('DOMContentLoaded', function () {
     var status = document.getElementById('status');
     var manual = document.getElementById('manual');

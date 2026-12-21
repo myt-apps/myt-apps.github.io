@@ -9,7 +9,7 @@ const root = path.resolve(import.meta.dirname, '..');
 const read = (f) => fs.readFileSync(path.join(root, f), 'utf8');
 const site = read('assets/site.js');
 const tv = read('tv/tv.js');
-const REPO = 'storetmobiles2-code/myTime-releases';
+const REPO = 'myt-apps/masjid-time-releases';
 const apkUrl = `https://github.com/${REPO}/releases/download/v1.11.0-build42/MasjidTime-1.11.0.apk`;
 
 const release = {
