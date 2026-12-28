@@ -149,6 +149,33 @@
           </div>
         </article>
 
+        <article class="app tile wide reveal" id="mytcam" data-status="live" data-tint="cam">
+          <div class="tile-copy">
+            <img class="icon" src="assets/icons/mytcam.png" alt="" width="64" height="64">
+            <h3>myTcam</h3>
+            <p class="tagline">Watch your CP Plus and Dahua cameras on a phone, an Android TV or an LG monitor. It alerts you when it sees a person or a vehicle at night, with the picture and a short clip.</p>
+            <ul class="chips" aria-label="Works on">
+              <li>Android phones</li><li>Android TV</li><li>LG webOS monitors</li>
+            </ul>
+            <div class="actions" data-release-repo="syedwaheedz/myTcam">
+              <a class="btn primary" data-download href="https://github.com/syedwaheedz/myTcam/releases/latest">Download for Android</a>
+              <a class="btn ghost" href="#mytcam-help" data-open-help="mytcam-help">How to install</a>
+            </div>
+            <p class="meta" data-meta hidden></p>
+            <details class="check" data-check hidden>
+              <summary>Check the file</summary>
+              <p>After downloading, the file's SHA-256 fingerprint should be:</p>
+              <code data-sha></code>
+            </details>
+          </div>
+          <div class="mock cams" aria-hidden="true">
+            <div class="cam-grid">
+              <i><b>Gate</b></i><i class="seen"><b>Shop front</b><s></s></i><i><b>Counter</b></i><i><b>Store room</b></i>
+            </div>
+            <p class="cam-alert"><span class="live"></span> <b>Person seen</b> · Shop front · 11:42 PM</p>
+          </div>
+        </article>
+
         <article class="app tile wide reveal" id="home-repair" data-status="soon" data-tint="repair">
           <div class="tile-copy">
             <img class="icon" src="assets/icons/home-repair.svg" alt="" width="64" height="64">
@@ -184,6 +211,16 @@
             <li><strong>iPhone (Safari):</strong> tap the <strong>Share</strong> button, then <strong>Add to Home Screen</strong>.</li>
           </ul>
           <p>It then opens like any other app, and it always has the newest version.</p>
+        </details>
+
+        <details id="mytcam-help" class="help reveal">
+          <summary>Install myTcam on a phone, an Android TV or an LG monitor</summary>
+          <ul>
+            <li><strong>Android phone:</strong> open this page on the phone, tap <strong>Download for Android</strong> on myTcam, open the file and tap <strong>Install</strong>. If the phone asks, allow Chrome to install unknown apps.</li>
+            <li><strong>Android TV:</strong> install the free <strong>Downloader</strong> app from the Play Store, open it, type <strong>myt-apps.github.io/cam</strong> and press <strong>Go</strong>, then <strong>Install</strong>.</li>
+            <li><strong>LG webOS monitor or TV:</strong> download the <strong>.ipk</strong> file from the <a href="https://github.com/syedwaheedz/myTcam/releases/latest">newest myTcam release</a> and install it with LG's Developer Mode app.</li>
+          </ul>
+          <p>Then add your recorder: its InstaOn serial number, or its address on your Wi-Fi, with the recorder's username and password. Alerts are set in the app's <strong>Rules</strong> tab. myTcam's person and vehicle detection runs on your own device; no pictures are sent anywhere except the alerts you set up.</p>
         </details>
 
         <details id="tv-help" class="help reveal">
