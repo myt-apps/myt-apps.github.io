@@ -20,8 +20,16 @@ const release = {
   ],
 };
 
+const PLOT = 'myt-apps/plot-map-releases';
+const plotApk = `https://github.com/${PLOT}/releases/download/v0.1.0-build105/PlotMap-0.1.0.apk`;
+const plotRelease = {
+  tag_name: 'v0.1.0-build105', published_at: '2026-12-28T10:00:00Z',
+  assets: [{ name: 'PlotMap-0.1.0.apk', size: 5242880, digest: 'sha256:' + 'cd'.repeat(32), browser_download_url: plotApk }],
+};
+
 function fakeFetch(mode) {
-  return async () => {
+  return async (url) => {
+    if (mode === 'ok' && String(url).includes(PLOT)) return { status: 200, ok: true, json: async () => plotRelease };
     if (mode === 'offline') throw new Error('offline');
     if (mode === 'missing') return { status: 404, ok: false, json: async () => ({}) };
     if (mode === 'limited') return { status: 403, ok: false, json: async () => ({}) };
@@ -50,6 +58,17 @@ test('a release fills in the download button, version, size and fingerprint', as
   assert.match(card(w).querySelector('[data-meta]').textContent, /^Version 1\.11\.0 · 22\.4 MB/);
   assert.equal(card(w).querySelector('[data-sha]').textContent, 'ab'.repeat(32));
   assert.equal(card(w).querySelector('[data-check]').hidden, false);
+  w.close();
+});
+
+test('Plot Map fills in from its own releases repo', async () => {
+  const w = await load('index.html', 'ok');
+  const plot = w.document.querySelector('#plot-map');
+  assert.equal(plot.querySelector('[data-download]').getAttribute('href'), plotApk);
+  assert.match(plot.querySelector('[data-meta]').textContent, /^Version 0\.1\.0 · 5\.0 MB/);
+  assert.equal(plot.querySelector('[data-sha]').textContent, 'cd'.repeat(32));
+  // Masjid Time still links its own file, not Plot Map's.
+  assert.equal(button(w).getAttribute('href'), apkUrl);
   w.close();
 });
 

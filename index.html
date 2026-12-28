@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>myT Apps</title>
-  <meta name="description" content="Apps for clinics, masjids, food and home services in Mahabubnagar. They open right in your phone's browser, and Masjid Time installs on any Android TV.">
+  <meta name="description" content="Apps for clinics, masjids, food, home services and land in Mahabubnagar. They open right in your phone's browser, Masjid Time installs on any Android TV, and Plot Map installs on Android phones.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#07090c">
@@ -39,7 +39,7 @@
       <div class="hero-copy reveal">
         <p class="pill"><span class="dot"></span> Made in Mahabubnagar</p>
         <h1>Apps that just work. <span class="soft">No app store needed.</span></h1>
-        <p class="lead">Clinic tokens, food delivery, home repairs and masjid prayer times. Open them in your phone's browser, or put Masjid Time on any Android TV.</p>
+        <p class="lead">Clinic tokens, food delivery, home repairs, masjid prayer times and a map of every plot and survey number. Open them in your phone's browser, or install Masjid Time and Plot Map on Android.</p>
         <div class="actions">
           <a class="btn primary big" href="#apps">See the apps</a>
           <a class="btn ghost big" href="#help">How to install</a>
@@ -69,7 +69,7 @@
     <section id="apps" class="wrap section" aria-labelledby="apps-title">
       <div class="section-head reveal">
         <p class="kicker">The apps</p>
-        <h2 id="apps-title">Four apps for everyday life.</h2>
+        <h2 id="apps-title">Five apps for everyday life.</h2>
       </div>
 
       <!--
@@ -77,8 +77,8 @@
         - To make a web app live: replace its "Coming soon" <span> with
           <a class="btn primary" href="https://ITS-ADDRESS/">Open app</a>
           and change data-status="soon" to data-status="live".
-        - Masjid Time's download button fills itself in from the newest release in
-          myt-apps/masjid-time-releases. Nothing to edit when a new version comes out.
+        - Masjid Time's and Plot Map's download buttons fill themselves in from the newest release in
+          myt-apps/masjid-time-releases and myt-apps/plot-map-releases. Nothing to edit when a new version comes out.
       -->
 
       <div class="bento">
@@ -109,6 +109,34 @@
               <div class="tv-row"><span>Fajr</span><span>Dhuhr</span><span class="on">Asr</span><span>Maghrib</span><span>Isha</span></div>
             </div>
             <div class="tv-stand"></div>
+          </div>
+        </article>
+
+        <article class="app tile wide reveal" id="plot-map" data-status="live" data-tint="plot">
+          <div class="tile-copy">
+            <img class="icon" src="assets/icons/plot-map.png" alt="" width="64" height="64">
+            <h3>Plot Map</h3>
+            <p class="tagline">See every plot and survey number in Mahabubnagar, measure land in guntas and gajalu, and chat with sellers on WhatsApp.</p>
+            <ul class="chips" aria-label="Works on">
+              <li>Android phones</li><li>Telugu, Urdu, English</li>
+            </ul>
+            <div class="actions" data-release-repo="myt-apps/plot-map-releases">
+              <a class="btn primary" data-download href="https://github.com/myt-apps/plot-map-releases/releases/latest">Download for Android</a>
+              <a class="btn ghost" href="#phone-help" data-open-help="phone-help">How to install</a>
+            </div>
+            <p class="meta" data-meta hidden></p>
+            <details class="check" data-check hidden>
+              <summary>Check the file</summary>
+              <p>After downloading, the file's SHA-256 fingerprint should be:</p>
+              <code data-sha></code>
+            </details>
+          </div>
+          <div class="mock plots" aria-hidden="true">
+            <div class="plot-grid">
+              <i class="ok"></i><i class="sold"></i><i class="ok"></i><i class="held"></i><i class="sold"></i><i class="ok"></i>
+              <i class="sold"></i><i class="ok"></i><i class="ok pick"></i><i class="sold"></i><i class="ok"></i><i class="held"></i>
+            </div>
+            <p class="plot-card"><b>Sy. No. 118/B</b> · 1 acre 6 guntas · For sale</p>
           </div>
         </article>
 
@@ -196,6 +224,16 @@
           </ol>
           <p>No Downloader? Download the file on a phone or computer, copy it to a USB stick, and open it with the TV's file manager.</p>
           <p>Newer versions of Masjid Time can update themselves. Turn this on under <strong>Updates</strong> in the app's TV settings.</p>
+        </details>
+
+        <details id="phone-help" class="help reveal">
+          <summary>Install Plot Map on an Android phone</summary>
+          <ol>
+            <li>Open this page on the phone and tap <strong>Download for Android</strong> on Plot Map.</li>
+            <li>Open the downloaded file. If the phone asks, allow Chrome to install unknown apps.</li>
+            <li>Tap <strong>Install</strong>, then open Plot Map and choose your language.</li>
+          </ol>
+          <p>Survey boundaries in Plot Map come from TGRAC's public map and are for reference only. For buying land, get the certified survey sketch from the mandal surveyor.</p>
         </details>
 
         <details id="safety" class="help reveal">
