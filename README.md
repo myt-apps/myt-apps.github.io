@@ -1,7 +1,7 @@
 # myt-apps.github.io
 
 myT Apps: the download page for our apps. Web apps open in the browser, and
-Masjid Time has a download for Android TVs.
+Masjid Time has a download for Android TVs, and Plot Map a download for Android phones.
 
 ## Pages
 
@@ -27,6 +27,8 @@ The site then opens at https://myt-apps.github.io/.
 - **New Masjid Time version:** nothing to do. The page asks GitHub for the newest
   release in `myt-apps/masjid-time-releases` and links its `.apk` file,
   with its size, date and SHA-256 fingerprint.
+- **New Plot Map version:** nothing to do either. The page reads the newest release in
+  `myt-apps/plot-map-releases`, which Plot Map's build publishes after each merge.
 - **Add an app:** copy a card in `index.html` and add its 192 px icon to `assets/icons/`.
 
 Fonts (Unbounded, Geist; SIL Open Font License, see `assets/fonts/OFL.txt`) are served from this site.

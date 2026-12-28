@@ -135,6 +135,7 @@ h2 { font: 800 clamp(2rem, 5.4vw, 3.6rem)/1.05 var(--display); letter-spacing: -
 .tile[data-tint="queue"]  { --a: var(--teal); --b: #0b5d63; }
 .tile[data-tint="rovo"]   { --a: var(--orange); --b: #6b2410; }
 .tile[data-tint="repair"] { --a: var(--blue); --b: #123a7a; }
+.tile[data-tint="plot"]   { --a: #2fd08a; --b: #0f5a45; }
 .icon { width: 64px; height: 64px; border-radius: 18px; box-shadow: 0 14px 30px -12px rgba(0,0,0,.8); margin-bottom: 18px; }
 .app h3 { font: 800 clamp(1.6rem, 3.6vw, 2.3rem)/1.05 var(--display); letter-spacing: -.02em; margin: 0 0 8px; }
 .tagline { color: #c9d1d8; margin: 0 0 16px; max-width: 30em; }
@@ -172,6 +173,16 @@ h2 { font: 800 clamp(2rem, 5.4vw, 3.6rem)/1.05 var(--display); letter-spacing: -
 .trades { display: flex; flex-wrap: wrap; gap: 8px; align-content: center; }
 .trades span { padding: 10px 14px; border-radius: 14px; background: rgba(61,139,255,.14); border: 1px solid rgba(61,139,255,.35); font-weight: 600; font-size: 15px; }
 .verified { width: 100%; margin: 6px 0 0; color: #9cc4ff; font-size: 14px; }
+
+.plots { display: grid; gap: 14px; }
+.plot-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; padding: 10px; border-radius: 16px; background: repeating-linear-gradient(90deg, rgba(255,255,255,.04) 0 1px, transparent 1px 22px), #0b2a20; }
+.plot-grid i { aspect-ratio: 1 / 1.6; border-radius: 6px; border: 1px solid rgba(255,255,255,.35); }
+.plot-grid .ok { background: rgba(47,208,138,.55); }
+.plot-grid .sold { background: rgba(154,163,171,.35); }
+.plot-grid .held { background: rgba(242,163,58,.6); }
+.plot-grid .pick { outline: 3px solid #fff; outline-offset: 1px; }
+.plot-card { margin: 0; font-size: 14px; color: #bfeedd; }
+.plot-card b { color: var(--ink); }
 
 /* Help */
 .help-list { display: grid; gap: 12px; }
